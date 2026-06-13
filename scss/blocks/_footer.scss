@@ -1,0 +1,104 @@
+.footer {
+    background-color: #F7F7F7;
+    padding: 118px 0 56px;
+}
+
+.footer__wrapper {
+}
+
+.footer__list {
+    @include o-flex;
+    gap: 152px;
+    justify-content: center;
+    margin-bottom: 118px;
+}
+
+.foooter__item {
+}
+
+.footer__logo {
+    color: #1E1E1E;
+    font-weight: 400;
+    font-family: 'Gilroy-Bold';
+    font-size: 28px;
+    margin-bottom: 29px;
+}
+
+.footer__desc {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Medium';
+    font-size: 15px;
+}
+
+.footer__item {
+}
+
+.footer__opportunities {
+    @include o-flex;
+    gap: 110px;
+}
+
+.footer__opportunity {
+}
+
+.footer__title {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Medium';
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 16px;
+}
+
+.footer__active {
+    font-family: 'DM Sans';
+    color: #F6973F;
+    font-size: 17px;
+}
+
+.footer__social {
+    @include o-flex;
+    gap: 16px;
+    margin-top: 16px;    
+    height: 18.4px;
+}
+
+.footer__in {
+    width: 22%;
+}
+
+.footer__link {
+}
+
+.footer__photo {
+}
+
+.footer__text {
+    font-family: 'Gilroy-Medium';
+    font-size: 15px;
+    color: #1E1E1E;
+}
+
+.footer__year {
+    color: #1E2833;
+    font-family: 'DM Sans';
+    font-size: 15px;
+}
+
+.footer__policy {
+    @include o-flex;
+    gap: 40px;
+}
+
+.footer__security {
+    gap: 575px;
+    margin-bottom: 0;
+}
+
+.footer__terms {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Medium';
+    font-size: 15px;
+}
+
+.footer__privarcy {
+}

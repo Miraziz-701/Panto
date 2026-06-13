@@ -1,0 +1,135 @@
+.review {
+    padding: 214px 0 244px;
+}
+
+.review__wrapper {
+    text-align: center;
+}
+
+.review__type {
+    color: #E58411;
+    font-family: 'Gilroy-SemiBold';
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.review__title {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Bold';
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 60px;
+}
+
+.review__list {
+    @include o-flex;
+    justify-content: center;
+    gap: 39px;
+    position: relative;
+}
+
+.review__left {
+    position: absolute;
+    left: calc(101px - 26px);
+    top: 144px;
+    background-color: #FFFFFF;
+    display: flex;
+    border-radius: 26px;
+    padding: 12px;
+    box-shadow: 0 7px 20px #0000000F;
+}
+
+.review__direct {
+}
+
+.review__right {
+    position: absolute;
+    right: calc(101px - 26px);
+    top: 144px;
+    background-color: #FFFFFF;
+    border-radius: 26px;
+    display: flex;
+    padding: 12px;
+    box-shadow: 0 7px 20px #0000000F;
+}
+
+.review__in {
+    display: flex;
+    align-items: end;
+    border-radius: 18px;
+    width: 370px;
+    height: 476px;
+    box-shadow: 0px 20px 20px #dac8b8;
+    
+}
+
+.review__bg1 {
+    background-image: url('../images/unsplash__HqHX3LBN18.svg');
+    background-size: cover;
+}
+
+.review__bg2 {
+    background-image: url('../images/unsplash_JaXs8Tk5Iww.svg');
+    background-size: cover;
+}
+
+.review__bg3 {
+    background-image: url('../images/unsplash_h2_3dL9yLpU.svg');
+    background-size: cover;
+}
+
+
+.review__item {
+}
+
+.review__box {
+    background-color: #fff;
+    width: 334px;
+    margin: 0 auto 18px;
+    border-radius: 10px;
+    padding: 38px 0 17px;
+    position: relative;
+}
+
+.review__avatar {
+    position: absolute;
+    left: 142px;
+    top: -38px;
+    background-color: #fff;
+    border-radius: 280px;
+    padding: 8px;
+}
+
+.review__profile {
+    box-shadow: 0px 20px 20px #dac8b8;
+    border-radius: 287px;
+}
+
+.review__name {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Bold';
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.review__job {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Regular';
+    font-weight: 400;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.review__text {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Regular';
+    font-size: 14px;
+    width: 251px;
+    margin: 0 auto 22px;
+}
+
+.review__star {
+}

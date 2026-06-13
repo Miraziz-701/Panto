@@ -1,0 +1,130 @@
+.header {
+    background-image: url('../images/Rectangle 1441.svg');
+    background-size: cover;
+}
+
+.header__wrapper {
+    padding: 40px 0;
+}
+
+.header__menu {
+    @include flex;
+}
+
+.header__item {
+    position: relative;
+}
+
+.header__name {
+    color: #FFFFFF;
+    font-family: 'Gilroy-Bold';
+    font-size: 28px;
+}
+
+.header__opportunity {
+    @include flex;
+    gap: 65px;
+}
+
+.header__supitem {
+}
+
+.header__box {
+    @include flex;
+    gap: 8px;
+}
+
+.header__link {
+    font-family: 'Gilroy-Medium';
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.header__down {
+    margin-top: 2px;
+}
+
+.header__cart {
+    width: 34px;
+    height: 34px;
+}
+
+.header__number {
+    position: absolute;
+    right: -5px;
+    top: 0;
+    color: #FFFFFF;
+    padding: 6px;
+    font-size: 12px;
+    display: inline-block;
+    border-radius: 20px;
+    width: 20px;
+    background-color: #E58411;
+    border: none;
+}
+
+.header__interior {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 524px;
+    padding-top: 98px;
+}
+
+.header__furniture {
+    width: 900px;
+    text-align: center;
+}
+
+.header__title {
+    font-family: 'Gilroy-Bold';
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 100px;
+    text-transform: capitalize;
+    color: #FFFFFF;
+}
+
+.header__desc {
+    color: #FFFFFF;
+    font-family: 'Gilroy-Regular';
+    font-size: 24px;
+    font-weight: 400;
+    width: 600px;
+    margin: 14px auto 45px;
+
+}
+
+.header__place {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.header__search {
+    background-color: #FFFFFF26;
+    border: 1px solid #FFFFFF99;
+    border-radius: 42px;
+    padding: 15px 20px;
+    width: 344px;
+}
+
+.header__search::placeholder {
+    color: #FFFFFF;
+    font-family: 'Gilroy-Regular';
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.header__find {
+    background-color: #E58411;
+    padding: 11px;
+    height: 40px;
+    border-radius: 24px;
+    position: absolute;
+    right: 283px;
+    top: 4px;
+}
+
+.header__lupa {
+}

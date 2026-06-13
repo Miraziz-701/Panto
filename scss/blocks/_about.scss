@@ -1,0 +1,146 @@
+.about {
+    position: relative;
+}
+
+.about__wrapper {
+    padding: 306px 0 0;
+}
+
+.about__list {
+    @include flex;
+    gap: 141px;
+    flex-direction: row;
+}
+
+.about__list2 {
+    flex-direction: row-reverse;
+}
+
+.about__in {
+    width: 70%;
+}
+
+.about__in1 {
+    width: 115%;
+}
+
+.about__item {
+}
+
+.about__bg {
+    background-image: url('../images/Rectangle 1446.svg');
+    width: 629px;
+    height: 445px;
+    background-size: cover;
+    z-index: 2;
+    position: relative;
+    box-shadow: 0px 20px 20px #dac8b8;
+}
+
+.about__photos {
+    @include flex;
+    gap: 42px;
+    position: relative;
+    z-index: 3;
+}
+
+.about__photo {
+}
+
+.about__bg1 {
+    background-image: url('../images/Group 48095417.svg');
+    width: 223px;
+    height: 250px;
+    background-size: cover;
+}
+
+.about__bg2 {
+    background-image: url('../images/Group 48095419.svg');
+    width: 223px;
+    height: 338px;
+    background-size: cover;
+}
+
+.about__bg3 {
+    background-image: url('../images/Rectangle 1448.svg');
+    width: 629px;
+    height: 445px;
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0px 20px 20px #dac8b8;
+}
+
+.about__experience {
+    text-transform: uppercase;
+    color: #E58411;
+    font-family: 'Gilroy-SemiBold';
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.about__title {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Bold';
+    font-weight: 400;
+    font-size: 42px;
+    text-transform: capitalize;
+    margin: 20px 0;
+}
+
+.about__desc {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Regular';
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+.about__box {
+    @include o-flex;
+    gap: 13px;
+}
+
+.about__more {
+}
+
+.about__text {
+    color: #E58411;
+    font-family: 'Gilroy-Medium';
+    font-size: 14px;
+}
+
+.about__arrow {
+    margin-top: 6px;
+}
+
+
+.about__rectangle1 {
+    position: absolute;
+    background-color: #F7F7F7;
+    width: 495px;
+    height: 422px;
+    left: calc(50% - 699px - 172px);
+    top: 240px;
+    z-index: 1;
+    border-radius: 20px;
+}
+
+.about__main {
+    position: absolute;
+    background-color: #F7F7F7;
+    width: 495px;
+    height: 422px;
+    right: calc(50% - 566px - 172px);
+    top: 313px;
+    z-index: 1;
+    border-radius: 20px;
+}
+
+.about__rectangle2 {
+    position: absolute;
+    background-color: #F7F7F7;
+    width: 495px;
+    height: 301px;
+    left: calc(50% - 566px + 61px);
+    top: 378px;
+    border-radius: 20px;
+}

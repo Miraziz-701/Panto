@@ -1,0 +1,66 @@
+.choosing {
+}
+
+.choosing__wrapper {
+    padding: 120px 0;
+}
+
+.choosing__list {
+    @include flex;
+    gap: 130px;
+}
+
+.choosing__item {
+}
+
+.choosing__why {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Bold';
+    font-weight: 400;
+    font-size: 42px;
+    width: 242px;
+}
+
+.choosing__facilities {
+    @include flex;
+    gap: 28px;
+}
+
+.choosing__title {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Bold';
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.choosing__desc {
+    color: #1E1E1E;
+    font-family: 'Gilroy-Regular';
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.choosing__provide {
+    width: 284px;
+}
+
+.choosing__box {
+    @include o-flex;
+    gap: 13px;
+}
+
+.choosing__info {
+}
+
+.choosing__more {
+    color: #E58411;
+    font-family: 'Gilroy-Medium';
+    font-size: 14px;
+}
+
+.choosing__vector {
+    width: 48px;
+    height: 24px;
+    margin-top: 7px;
+}
